@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235313-C40F-KomlosSosStrictMajorityTreeEmbedding",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "24304a0f00b354fa69a2a520fa1448fdb797a01b3e4d1c88aa022c71de9a2912",
+      "source": {
+        "revision": "bc198f1fe7cd3736fc93a0b33385f5fbe2af9dcc",
+        "path": "README.md",
+        "sha256": "2906fa7dd37498621617c54df634325a768ec91b7a2405fef5afd84fcbdae63c",
+        "authors": [
+          "János Komlós",
+          "Vera T. Sós"
+        ],
+        "locator": "Section 2, Conjecture 2.3, printed page 49. The generalization attributed to Komlós and Sós requires a strict majority and counts tree edges.",
+        "prior_credit": "Erdős, Füredi, Loebl and Sós attribute this extension to János Komlós and Vera T. Sós. They report an approximate version by Komlós in Theorem 2.4. Zhao's Theorem 1.6 concerns the half-order case for host graphs of sufficiently large order."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $G$ be a simple graph on $n$ vertices and let $k$ be a nonnegative integer. Suppose strictly more than $n/2$ of the vertices of $G$ have degree at least $k$. Must $G$ contain every tree with exactly $k$ edges as a subgraph?",
+          "title": "Komlós–Sós Tree Embedding Conjecture with a Strict Majority",
+          "value": "The formalization preserves the original strict majority and the independently varying degree and edge-count parameter. It specifies how to test whether each tree of that edge count occurs as a subgraph."
+        },
+        "zh": {
+          "statement": "设 $G$ 是一个有 $n$ 个顶点的简单图，$k$ 是非负整数。若 $G$ 中度数至少为 $k$ 的顶点严格多于 $n/2$ 个，那么 $G$ 是否一定包含每一棵恰有 $k$ 条边的树作为子图？",
+          "title": "科姆洛什–绍什树嵌入猜想的严格多数版本",
+          "value": "形式化保留原文的严格多数条件，并让度数门槛和树的边数使用独立于宿主图阶数的同一个参数。它明确了怎样判定给定边数的每一棵树是否作为子图出现。"
+        }
+      }
+    }
+  }
 }
